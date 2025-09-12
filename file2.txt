@@ -4,3 +4,9 @@ const division = (a:number , b:number):number =>{
   if(b === 0) throw new Error("denominator  cannot be a zero");
   return a/b; 
 }
+
+--Zilong Wang -A00458589
+
+def maximum(a, b):
+      return max(a, b)
+      
