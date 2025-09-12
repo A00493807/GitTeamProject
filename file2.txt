@@ -7,6 +7,6 @@ const division = (a:number , b:number):number =>{
 
 --Zilong Wang -A00458589
 
-def maximum(a, b):
-      return max(a, b)
+def minimum(a, b):
+      return min(a, b)
       
