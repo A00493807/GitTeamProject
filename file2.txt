@@ -1,0 +1,6 @@
+-- Sridhar Vadla - A00493807
+
+const division = (a:number , b:number):number =>{
+  if(b === 0) throw new Error("denominator  cannot be a zero");
+  return a/b; 
+}
