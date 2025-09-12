@@ -1,0 +1,4 @@
+-- Jeevan Dhakal - A00464915
+
+def mod(a, b):
+    a % b
