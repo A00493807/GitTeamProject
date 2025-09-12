@@ -12,3 +12,7 @@ const addition =(a:number , b:number):number=>{
 def Multiplication(a, b):
       return a * b
       
+-- Jeevan Dhakal - A00464915
+
+def subtraction(a, b):
+  return a - b

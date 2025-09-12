@@ -10,3 +10,7 @@ const division = (a:number , b:number):number =>{
 def minimum(a, b):
       return min(a, b)
       
+-- Jeevan Dhakal - A00464915
+
+def mod(a, b):
+    a % b
