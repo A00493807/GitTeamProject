@@ -5,3 +5,10 @@
 const addition =(a:number , b:number):number=>{
   return a+b;
 }
+
+
+--Zilong Wang -A00458589
+
+def Multiplication(a, b):
+      return a * b
+      
