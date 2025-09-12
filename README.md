@@ -12,7 +12,7 @@
     2. added division function
     3. added maximum  function 
 
-    ## Zilong Wang - A00458589
+    Zilong Wang - A00458589
     - on branch feature/A00458589
     1. added multiplication function 
     2. added minimum function
